@@ -9,3 +9,12 @@ function multiply(a, b) {
 }
 
 console.log("Multiply is:", multiply(2, 3));
+
+function safeSum(a, b) {
+  if (typeof a !== 'number' || typeof b !== 'number') {
+    throw new Error("Inputs must be numbers");
+  }
+  return a + b;
+}
+
+console.log("Safe sum is:", safeSum(4, 5));
